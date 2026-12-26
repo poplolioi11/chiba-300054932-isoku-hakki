@@ -1,0 +1,53 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914",
+      "website": "https://github.com/poplolioi11"
+    }
+  ],
+  "title": "《醫則發揮》（河津省庵，五冊，千葉大學附屬圖書館亥鼻分館，國書 300054932） / Isoku hakki — Kawazu Shōan on the Human Body and the Senses (five volumes, Chiba University)",
+  "url": "https://github.com/poplolioi11/chiba-300054932-isoku-hakki/releases/tag/v0.1.0",
+  "version": "0.1.0",
+  "date-released": "2026-12-26",
+  "keywords": [
+    "醫學史",
+    "History of medicine",
+    "日本醫學史",
+    "History of Japanese medicine",
+    "東亞醫學",
+    "East Asian medicine",
+    "江戶時代",
+    "Edo period",
+    "蘭學",
+    "Rangaku",
+    "解剖學史",
+    "History of anatomy",
+    "生理學史",
+    "History of physiology",
+    "視覺史",
+    "History of vision",
+    "眼科學史",
+    "History of ophthalmology",
+    "光學史",
+    "History of optics",
+    "感官知覺",
+    "Sensory perception",
+    "醫學術語",
+    "Medical terminology",
+    "醫學翻譯",
+    "Medical translation",
+    "漢文訓讀",
+    "Kanbun kundoku",
+    "河津省庵",
+    "Kawazu Shōan",
+    "數位人文",
+    "Digital humanities"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300054932-isoku-hakki",
+  "license": "CC-BY-4.0"
+}

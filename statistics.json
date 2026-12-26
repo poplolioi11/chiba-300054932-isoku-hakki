@@ -1,0 +1,61 @@
+{
+  "frames": 136,
+  "layout_regions": 2450,
+  "units": 2135,
+  "marked_groups": 15,
+  "gap_signs": 1,
+  "annotation_rows": 347,
+  "physical_units": 2111,
+  "additional_lines": 24,
+  "additional_units": {
+    "063R04": "figure-label",
+    "063R05": "figure-label",
+    "063R06": "figure-label",
+    "063R07": "figure-label",
+    "063L02": "figure-label",
+    "063L03": "figure-label",
+    "063L04": "figure-label",
+    "064R03": "figure-label",
+    "064R04": "figure-label",
+    "064R05": "figure-label",
+    "064R06": "figure-label",
+    "064R07": "figure-label",
+    "064R08": "figure-label",
+    "064L08": "figure-label",
+    "064L09": "figure-label",
+    "065R01": "figure-label",
+    "065R02": "figure-label",
+    "065R07": "figure-label",
+    "065L01": "figure-label",
+    "065L02": "figure-label",
+    "066L04": "figure-label",
+    "066L05": "figure-label",
+    "066L06": "figure-label",
+    "066L07": "figure-label"
+  },
+  "reading_frames": 124,
+  "reading_units": 2135,
+  "figure_regions": 11,
+  "physical_volumes": [
+    [
+      1,
+      33
+    ],
+    [
+      34,
+      67
+    ],
+    [
+      68,
+      95
+    ],
+    [
+      96,
+      122
+    ],
+    [
+      123,
+      136
+    ]
+  ]
+}
