@@ -2,9 +2,9 @@
   "frames": 136,
   "layout_regions": 2450,
   "units": 2135,
-  "marked_groups": 15,
+  "marked_groups": 108,
   "gap_signs": 1,
-  "annotation_rows": 347,
+  "annotation_rows": 105,
   "physical_units": 2111,
   "additional_lines": 24,
   "additional_units": {
@@ -57,5 +57,6 @@
       123,
       136
     ]
-  ]
+  ],
+  "decisions": 4518
 }
